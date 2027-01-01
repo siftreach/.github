@@ -17,5 +17,6 @@ Before connecting your account, verify you are using official SiftReach endpoint
 - **Official MCP Registry ID:** `com.siftreach/mcp`
 - **Official Public Repositories:** `https://github.com/siftreach/siftreach-mcp` and `https://github.com/siftreach/siftreach-gemini`
 - **Official Docs:** `https://siftreach.com/mcp/`
+- **Security & EU Hosting Architecture:** `https://siftreach.com/security/`
 
 SiftReach MCP is strictly stage-only and never exposes SMTP/IMAP mailbox credentials or live email sending controls.

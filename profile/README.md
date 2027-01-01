@@ -9,6 +9,7 @@
 - **Remote Streamable HTTP MCP:** `https://app.siftreach.com/api/mcp` (OAuth 2.1, strictly stage-only, $0 built-in AI quota)
 - **Official MCP Distribution & Install Matrix:** https://siftreach.com/mcp/
 - **SiftReach for ChatGPT & Codex:** https://siftreach.com/mcp/chatgpt/
+- **Security, EU Hosting & GDPR:** https://siftreach.com/security/
 
 ## Public Repositories
 
